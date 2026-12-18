@@ -1,4 +1,6 @@
-# Sam na cestách — kostra 0.1.0 (jen lokálně)
+# Sam na cestách — kostra 0.1.0
+
+Schválená Jiřím 18. 12. 2026, zdroj v tomto repu; žádný deploy ani publikování.
 
 Dopravní značky, přecházení a kolo, co dělat, když se ztratím. Pro děti 4–12 let, CZ+SK.
 3 světy, 18 úloh (vlastní obsah). Jedna otázka najednou, max. 3 odpovědi,
