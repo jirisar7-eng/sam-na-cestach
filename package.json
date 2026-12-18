@@ -1,0 +1,10 @@
+{
+  "name": "sam-na-cestach",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sam na cestách — dopravní výchova 4–12 let, kostra 0.1.0",
+  "scripts": {
+    "test": "node --test testy/*.test.mjs"
+  }
+}
